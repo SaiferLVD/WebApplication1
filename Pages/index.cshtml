@@ -1,0 +1,180 @@
+﻿@page
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная — Веб-приложение</title>
+    <style>
+            /* Базовые стили в духе стандартного шаблона ASP.NET / VS */
+            :root {
+                --primary: #0078d4;
+                --primary-hover: #005a9e;
+                --bg-light: #f8f9fa;
+                --text-dark: #212529;
+                --text-muted: #6c757d;
+                --border-color: #dee2e6;
+            }
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+            }
+            body {
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                color: var(--text-dark);
+                line-height: 1.6;
+                display: flex;
+                flex-direction: column;
+                min-height: 100vh;
+            }
+            header {
+                background-color: #ffffff;
+                border-bottom: 1px solid var(--border-color);
+                box-shadow: 0 2px 4px rgba(0,0,0,0.04);
+                padding: 1rem 2rem;
+            }
+            .nav-container {
+                max-width: 1140px;
+                margin: 0 auto;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
+            .brand {
+                font-size: 1.25rem;
+                font-weight: 600;
+                color: var(--text-dark);
+                text-decoration: none;
+            }
+            .nav-links a {
+                color: var(--text-dark);
+                text-decoration: none;
+                margin-left: 1.5rem;
+                font-size: 0.95rem;
+            }
+            .nav-links a:hover {
+                color: var(--primary);
+            }
+            main {
+                flex: 1;
+                max-width: 1140px;
+                width: 100%;
+                margin: 0 auto;
+                padding: 2rem;
+            }
+            .hero {
+                text-align: center;
+                padding: 3.5rem 1rem;
+                background-color: var(--bg-light);
+                border-radius: 6px;
+                border: 1px solid var(--border-color);
+                margin-bottom: 2.5rem;
+            }
+            .hero h1 {
+                font-size: 2.5rem;
+                font-weight: 300;
+                margin-bottom: 1rem;
+            }
+            .hero p {
+                font-size: 1.15rem;
+                color: var(--text-muted);
+                max-width: 650px;
+                margin: 0 auto 1.5rem;
+            }
+            .btn {
+                display: inline-block;
+                background-color: var(--primary);
+                color: #ffffff;
+                padding: 0.6rem 1.4rem;
+                border-radius: 4px;
+                text-decoration: none;
+                font-size: 1rem;
+                transition: background-color 0.2s;
+            }
+            .btn:hover {
+                background-color: var(--primary-hover);
+            }
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+                gap: 1.5rem;
+            }
+            .card {
+                padding: 1.5rem;
+                border: 1px solid var(--border-color);
+                border-radius: 6px;
+                background: #ffffff;
+            }
+            .card h2 {
+                font-size: 1.35rem;
+                font-weight: 500;
+                margin-bottom: 0.75rem;
+            }
+            .card p {
+                color: var(--text-muted);
+                font-size: 0.95rem;
+                margin-bottom: 1rem;
+            }
+            .card a {
+                color: var(--primary);
+                text-decoration: none;
+                font-size: 0.95rem;
+            }
+            .card a:hover {
+                text-decoration: underline;
+            }
+            footer {
+                border-top: 1px solid var(--border-color);
+                padding: 1.25rem 2rem;
+                text-align: center;
+                color: var(--text-muted);
+                font-size: 0.9rem;
+                margin-top: 3rem;
+            }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="nav-container">
+            <a href="#" class="brand">WebApplication1</a>
+            <nav class="nav-links">
+                <a href="#home">Главная</a>
+                <a href="#features">О проекте</a>
+                <a href="#contact">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="home">
+        <section class="hero">
+            <h1>Добро пожаловать</h1>
+            <a href="#features" class="btn">Узнать больше &raquo;</a>
+        </section>
+
+        <section id="features" class="grid">
+            <div class="card">
+                <h2>Быстрый старт</h2>
+                <p>Чистая структура без лишних зависимостей. Весь код находится в одном файле и готов к редактированию в Visual Studio или VS Code.</p>
+                <a href="#contact">Начать работу &raquo;</a>
+            </div>
+            <div class="card">
+                <h2>Защита HTTPS</h2>
+                <p>Поддержка локальных SSL-сертификатов при запуске через встроенный сервер разработки или при публикации на хостинг.</p>
+                <a href="#contact">Подробнее &raquo;</a>
+            </div>
+            <div class="card">
+                <h2>Адаптивность</h2>
+                <p>Интерфейс корректно отображается на экранах любых размеров — от широких мониторов до смартфонов.</p>
+                <a href="#contact">Документация &raquo;</a>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        &copy; 2026 — WebApplication1. Все права защищены.
+    </footer>
+
+</body>
+</html>
